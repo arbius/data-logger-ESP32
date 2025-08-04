@@ -82,7 +82,7 @@ def get_rtc_data():
 def get_dht22_data():
 
     # Initialize DHT22 sensor (DHT22 connected to pin 15)
-    dht22_sensor = dht.DHT22(Pin(15))
+    dht22_sensor = dht.DHT22(Pin(13))
 
     try:
         dht22_sensor.measure()

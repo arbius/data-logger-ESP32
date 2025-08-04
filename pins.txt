@@ -1,0 +1,24 @@
+1. **Hardware Connections**:
+   - DHT22 data pin → GPIO 15 23 red
+     DHT22 power + pin →  19 orange
+   - DHT22 power - pin →  15 brown
+
+   - DS3231 SCL → GPIO 16 27 green
+   - DS3231 SDA → GPIO 26 10 yellow
+   - DS3231 power + → 1 blue
+   - DS3231 power - → 32 purple
+
+    - LED (built-in) → GPIO 25
+
+2. **Hardware Connections**:
+   - DHT22 data pin → GPIO 13 15 red
+     DHT22 power + pin →  19 orange
+   - DHT22 power - pin →  15 brown
+
+   - DS3231 SCL → GPIO 33 8 yellow
+   - DS3231 SDA → GPIO 26 10 green
+   - DS3231 power + → 1 blue
+   - DS3231 power - → 32 purple
+
+    - LED (built-in) → GPIO 25
+

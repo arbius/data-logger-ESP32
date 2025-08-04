@@ -54,7 +54,7 @@ def main():
     connect_wifi(SSID, PASSWORD)
 
     # Define I2C bus for DS3231 (adjust SDA and SCL pins as needed)
-    i2c = I2C(1, scl=Pin(16), sda=Pin(26))
+    i2c = I2C(1, scl=Pin(33), sda=Pin(26))
 
     # Get the local time, e.g., offset of +2 hours for UTC+2 timezone
     local_time = get_local_time(offset_hours=-7)

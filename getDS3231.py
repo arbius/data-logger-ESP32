@@ -5,7 +5,7 @@ import time
  
 def do_getDS3231():
     sda_pin=Pin(26)
-    scl_pin=Pin(16)
+    scl_pin=Pin(33)
 
     i2c = I2C(scl=scl_pin, sda=sda_pin)
     time.sleep(0.5)
